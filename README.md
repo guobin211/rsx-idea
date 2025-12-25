@@ -1,6 +1,6 @@
 # RSX Language Support for IntelliJ IDEA
 
-![Build](https://github.com/guobin211/rsx-idea/workflows/Build/badge.svg)
+![Build](https://github.com/guobin211/rsx/workflows/Build/badge.svg)
 [![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
 
@@ -44,7 +44,7 @@ RSX Language Support provides comprehensive IDE features for RSX (Rust + TypeScr
 
 - Manually:
 
-  Download the [latest release](https://github.com/guobin211/rsx-idea/releases/latest) and install it manually using
+  Download the [latest release](https://github.com/guobin211/rsx/releases/latest) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
 ## RSX File Structure

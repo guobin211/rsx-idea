@@ -1,12 +1,12 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>com.github.guobin211.rsxidea</id>
-    <name>RSX Language Support</name>
+    <id>com.github.guobin211.rsx</id>
+    <name>rsx language support</name>
     <vendor email="guobin211@gmail.com" url="https://github.com/guobin211">guobin211</vendor>
 
     <!-- Plugin description -->
     <!-- Plugin description -->
-    <p>RSX Language Support for IntelliJ IDEA</p>
+    <p>rsx language support for IntelliJ IDEA</p>
     <p>Provides syntax highlighting, code folding, bracket matching, and more for RSX files.</p>
     <ul>
         <li>Syntax highlighting for Rust, TypeScript, HTML template, and SCSS sections</li>
@@ -26,7 +26,7 @@
         <!-- File Type -->
         <fileType
             name="RSX"
-            implementationClass="com.github.guobin211.rsxidea.filetype.RsxFileType"
+            implementationClass="com.github.guobin211.rsxij.filetype.RsxFileType"
             fieldName="INSTANCE"
             language="RSX"
             extensions="rsx"/>
@@ -34,36 +34,36 @@
         <!-- Language -->
         <lang.parserDefinition
             language="RSX"
-            implementationClass="com.github.guobin211.rsxidea.parser.RsxParserDefinition"/>
+            implementationClass="com.github.guobin211.rsxij.parser.RsxParserDefinition"/>
 
         <!-- Syntax Highlighting -->
         <lang.syntaxHighlighterFactory
             language="RSX"
-            implementationClass="com.github.guobin211.rsxidea.highlighting.RsxSyntaxHighlighterFactory"/>
+            implementationClass="com.github.guobin211.rsxij.highlighting.RsxSyntaxHighlighterFactory"/>
 
         <!-- Color Settings Page -->
         <colorSettingsPage
-            implementation="com.github.guobin211.rsxidea.highlighting.RsxColorSettingsPage"/>
+            implementation="com.github.guobin211.rsxij.highlighting.RsxColorSettingsPage"/>
 
         <!-- Code Folding -->
         <lang.foldingBuilder
             language="RSX"
-            implementationClass="com.github.guobin211.rsxidea.folding.RsxFoldingBuilder"/>
+            implementationClass="com.github.guobin211.rsxij.folding.RsxFoldingBuilder"/>
 
         <!-- Bracket Matching -->
         <lang.braceMatcher
             language="RSX"
-            implementationClass="com.github.guobin211.rsxidea.brace.RsxBraceMatcher"/>
+            implementationClass="com.github.guobin211.rsxij.brace.RsxBraceMatcher"/>
 
         <!-- Commenter -->
         <lang.commenter
             language="RSX"
-            implementationClass="com.github.guobin211.rsxidea.commenter.RsxCommenter"/>
+            implementationClass="com.github.guobin211.rsxij.commenter.RsxCommenter"/>
 
         <!-- Code Completion -->
         <completion.contributor
             language="RSX"
-            implementationClass="com.github.guobin211.rsxidea.completion.RsxCompletionContributor"/>
+            implementationClass="com.github.guobin211.rsxij.completion.RsxCompletionContributor"/>
 
 
     </extensions>
